@@ -1,0 +1,3 @@
+[repo_stage]
+command = "stage"
+entry_point = "${root}/tools/repoman/stage.py:setup_repo_tool"

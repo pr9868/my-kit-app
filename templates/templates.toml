@@ -1,0 +1,6 @@
+[templates.kit-app-template]
+class = "GitTemplateCollection"
+name = "Kit App Template"
+url = "https://github.com/NVIDIA-Omniverse/kit-app-template"
+branch = "109.0"
+version = ""

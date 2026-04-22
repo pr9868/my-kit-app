@@ -1,0 +1,6 @@
+_build/
+_compiler/
+_repo/
+deps/
+.vscode/
+*.bat.bak

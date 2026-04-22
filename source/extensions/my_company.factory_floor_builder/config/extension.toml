@@ -1,0 +1,13 @@
+[package]
+title = "Factory Floor Builder"
+description = "Place and manage factory machines in your USD scene"
+version = "1.0.0"
+authors = ["Pradeep"]
+category = "Digital Twin"
+
+[dependencies]
+"omni.kit.uiapp" = {}
+"omni.usd" = {}
+
+[[python.module]]
+name = "my_company.factory_floor_builder"
